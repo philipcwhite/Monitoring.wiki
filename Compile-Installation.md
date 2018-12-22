@@ -1,4 +1,4 @@
-Compile/Install Notes
+## Application Compile/Install Notes
 
 In later releases I plan on packaging this via Innosetup but for now you can install it raw following the steps below.
 
@@ -33,3 +33,6 @@ For PyInstaller:
 
 * Compile: pyinstaller -F --hidden-import=win32timezone web_service.py
 * Install: C:\Progra~1\monitoring\web\web_service.exe install
+
+## SQL Install
+In HeidiSQL you can run the included monitoring.sql file.  You will also have to set up a default database user.  In our example we use test/test.  
