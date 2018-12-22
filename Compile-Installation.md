@@ -3,10 +3,10 @@ Compile/Install Notes
 In later releases I plan on packaging this via Innosetup but for now you can install it raw following the steps below.
 
 Windows application installation directories: 
-`C:\Progra~1\monitoring\
+C:\Progra~1\monitoring\
 C:\Progra~1\monitoring\collect
 C:\Progra~1\monitoring\event
-C:\Progra~1\monitoring\website`
+C:\Progra~1\monitoring\website
 
 MySQL/MariaDB SQL install script included.
 
