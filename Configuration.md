@@ -15,7 +15,7 @@ Server configuration is still a work in progress.  The Collector and the Event E
 * secure:1 <- Use SSL (SSL == 1, Non-SSL == 0)
 * mon_server:10.211.55.17 -> This is your server address.  While 0.0.0.0 will work for listening, it requires an IP for shutting down the service since it does an internal send to itself to kill the process.
 
-The webserver is currently configured internally in the Python code files.  
+The webserver is currently configured internally in the Python code files (wserver.py).
 ```Python
 class app_vars:
     # Server paths
@@ -37,3 +37,13 @@ class app_vars:
     # Service shutdown settings
     stop_ip = '127.0.0.1'
     stop_loop = False```
+
+## Agent Configuration
+
+The agent is also maintained by a settings.cfg file.
+
+* server:10.211.55.17 -> Set monitoring server address 
+* port:8888 -> Set monitoring server connection port
+* secure:1 -> Enable SSL/TLS 1.2 (SSL == 1, Non-SSL == 0)
+* log:0 -> Turn on logging (Not yet fully coded)
+* services:Spooler,LanmanServer -> Set services to be monitored (comma seperated list)
