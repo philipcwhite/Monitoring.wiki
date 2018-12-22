@@ -38,6 +38,10 @@ class app_vars:
     stop_ip = '127.0.0.1'
     stop_loop = False```
 
+## Creating a default web user
+In the website directory there is a python script to create a user named create_default_user.py.  By running this you will create a default user named admin with password test.
+
+
 ## Agent Configuration
 
 The agent is also maintained by a settings.cfg file.
