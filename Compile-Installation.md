@@ -14,8 +14,8 @@ If using Python (raw):
 
 I am currently writing the app on Python 3.7.1.  You must also install pymysql and pywin32.  pymysql is required for the database connection to MySQL/MariaDB.  pywin32 is required for running windows apps as a service.
 
-pip install pymysql
-pip install pywin32
+* pip install pymysql
+* pip install pywin32
 
 sc create monitoringcollect displayname="Monitoring Collect Engine" binPath="python.exe C:\Progra~1\monitoring\collect\collect_service.py" type=own error=ignore start=auto
 
